@@ -1,0 +1,1 @@
+console.log("ElectroMart Admin Panel Loaded");
