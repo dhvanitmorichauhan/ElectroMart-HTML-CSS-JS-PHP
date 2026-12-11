@@ -1,0 +1,695 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f9fa;
+    color:#212529;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+section{
+    padding:70px 0;
+}
+
+/* =========================================================
+   ELECTROMART - UNIQUE NAVBAR
+   ========================================================= */
+
+:root {
+    --nav-blue: #1769ff;
+    --nav-blue-dark: #0d47c7;
+    --nav-cyan: #00b8d9;
+    --nav-dark: #111827;
+    --nav-text: #4b5563;
+    --nav-border: #e5e7eb;
+    --nav-white: #ffffff;
+}
+
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+.custom-navbar {
+    min-height: 72px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-bottom: 1px solid rgba(229, 231, 235, 0.8);
+
+    box-shadow:
+        0 5px 25px rgba(17, 24, 39, 0.07);
+
+    backdrop-filter: blur(12px);
+
+    z-index: 1000;
+}
+
+
+/* =========================================================
+   NAVBAR CONTAINER
+   ========================================================= */
+
+.custom-navbar .container-fluid {
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.custom-navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-right: 40px;
+
+    color: var(--nav-dark);
+
+    text-decoration: none;
+
+    font-size: 23px;
+    font-weight: 800;
+
+    letter-spacing: -0.7px;
+
+    transition: 0.3s ease;
+}
+
+
+/* LOGO ICON */
+
+.logo-icon {
+    width: 39px;
+    height: 39px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--nav-blue),
+            var(--nav-cyan)
+        );
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    box-shadow:
+        0 8px 20px rgba(23, 105, 255, 0.25);
+
+    transition: 0.35s ease;
+}
+
+
+/* LOGO TEXT */
+
+.logo-text {
+    color: var(--nav-dark);
+}
+
+.logo-text span {
+    color: var(--nav-blue);
+}
+
+
+/* LOGO HOVER */
+
+.custom-navbar .logo:hover {
+    transform: translateY(-1px);
+}
+
+.custom-navbar .logo:hover .logo-icon {
+    transform: rotate(-8deg) scale(1.06);
+
+    box-shadow:
+        0 10px 25px rgba(23, 105, 255, 0.35);
+}
+
+
+/* =========================================================
+   MAIN MENU
+   ========================================================= */
+
+.main-menu {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+}
+
+
+/* =========================================================
+   NAV LINKS
+   ========================================================= */
+
+.main-menu .nav-link {
+    position: relative;
+
+    padding: 10px 15px !important;
+
+    color: var(--nav-text);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 10px;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* HOVER */
+
+.main-menu .nav-link:hover {
+    color: var(--nav-blue);
+
+    background: rgba(23, 105, 255, 0.07);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   ACTIVE NAV LINK
+   ========================================================= */
+
+.main-menu .nav-link.active {
+    color: var(--nav-blue);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(23, 105, 255, 0.10),
+            rgba(0, 184, 217, 0.07)
+        );
+}
+
+
+/* ACTIVE BOTTOM LINE */
+
+.main-menu .nav-link.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 3px;
+
+    width: 18px;
+    height: 3px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--nav-blue),
+            var(--nav-cyan)
+        );
+
+    transform: translateX(-50%);
+}
+
+
+/* =========================================================
+   RIGHT NAVBAR
+   ========================================================= */
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    margin-left: auto;
+}
+
+
+/* =========================================================
+   ICON BUTTON
+   ========================================================= */
+
+.icon-btn {
+    position: relative;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--nav-border);
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    color: #4b5563;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    transition: 0.3s ease;
+}
+
+
+/* ICON HOVER */
+
+.icon-btn:hover {
+    color: var(--nav-blue);
+
+    border-color: rgba(23, 105, 255, 0.25);
+
+    background: rgba(23, 105, 255, 0.06);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(17, 24, 39, 0.08);
+}
+
+
+/* =========================================================
+   CART BADGE
+   ========================================================= */
+
+.cart-badge {
+    position: absolute;
+
+    top: -6px;
+    right: -6px;
+
+    min-width: 19px;
+    height: 19px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 5px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ef4444,
+            #dc2626
+        );
+
+    color: #ffffff;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    border: 2px solid #ffffff;
+
+    box-shadow:
+        0 4px 10px rgba(239, 68, 68, 0.25);
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+   ========================================================= */
+
+.login-btn {
+    height: 42px;
+
+    padding: 0 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(23, 105, 255, 0.25);
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    color: var(--nav-blue);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+
+.login-btn:hover {
+    background: rgba(23, 105, 255, 0.07);
+
+    border-color: var(--nav-blue);
+
+    color: var(--nav-blue);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   REGISTER BUTTON
+   ========================================================= */
+
+.register-btn {
+    height: 42px;
+
+    padding: 0 19px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--nav-blue),
+            var(--nav-cyan)
+        );
+
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    box-shadow:
+        0 7px 18px rgba(23, 105, 255, 0.20);
+
+    transition: 0.3s ease;
+}
+
+
+.register-btn:hover {
+    background:
+        linear-gradient(
+            135deg,
+            var(--nav-blue-dark),
+            var(--nav-blue)
+        );
+
+    color: #ffffff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 11px 25px rgba(23, 105, 255, 0.30);
+}
+
+
+/* =========================================================
+   USER BUTTON
+   ========================================================= */
+
+.user-btn {
+    height: 42px;
+
+    padding: 0 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    border: 1px solid var(--nav-border);
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    color: var(--nav-dark);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+
+.user-btn:hover,
+.user-btn:focus {
+    border-color: rgba(23, 105, 255, 0.25);
+
+    background: rgba(23, 105, 255, 0.06);
+
+    color: var(--nav-blue);
+
+    box-shadow:
+        0 8px 20px rgba(17, 24, 39, 0.07);
+}
+
+
+/* USER ICON */
+
+.user-btn i {
+    color: var(--nav-blue);
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   USER DROPDOWN
+   ========================================================= */
+
+.navbar-right .dropdown-menu {
+    min-width: 210px;
+
+    margin-top: 10px;
+
+    padding: 8px;
+
+    border: 1px solid var(--nav-border);
+
+    border-radius: 15px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 18px 45px rgba(17, 24, 39, 0.13);
+
+    animation: dropdownShow 0.2s ease;
+}
+
+
+@keyframes dropdownShow {
+
+    from {
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* DROPDOWN ITEM */
+
+.navbar-right .dropdown-item {
+    padding: 10px 12px;
+
+    border-radius: 9px;
+
+    color: #374151;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    transition: 0.25s ease;
+}
+
+
+.navbar-right .dropdown-item i {
+    width: 22px;
+
+    margin-right: 5px;
+
+    color: var(--nav-blue);
+}
+
+
+.navbar-right .dropdown-item:hover {
+    background: rgba(23, 105, 255, 0.07);
+
+    color: var(--nav-blue);
+
+    transform: translateX(2px);
+}
+
+
+/* =========================================================
+   MOBILE TOGGLER
+   ========================================================= */
+
+.custom-navbar .navbar-toggler {
+    padding: 8px 10px;
+
+    border: 1px solid var(--nav-border);
+
+    border-radius: 10px;
+
+    box-shadow: none;
+}
+
+
+.custom-navbar .navbar-toggler:focus {
+    box-shadow:
+        0 0 0 3px rgba(23, 105, 255, 0.10);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1199px) {
+
+    .custom-navbar .container-fluid {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .custom-navbar .logo {
+        margin-right: 15px;
+    }
+
+    .main-menu {
+        gap: 0;
+    }
+
+    .main-menu .nav-link {
+        padding-left: 11px !important;
+        padding-right: 11px !important;
+    }
+
+}
+
+
+@media (max-width: 991px) {
+
+    .custom-navbar {
+        min-height: 65px;
+    }
+
+    .custom-navbar .navbar-collapse {
+        margin-top: 15px;
+
+        padding: 15px;
+
+        border: 1px solid var(--nav-border);
+
+        border-radius: 16px;
+
+        background: #ffffff;
+
+        box-shadow:
+            0 15px 35px rgba(17, 24, 39, 0.08);
+    }
+
+
+    .main-menu {
+        display: block;
+    }
+
+
+    .main-menu .nav-link {
+        padding: 11px 13px !important;
+
+        margin-bottom: 3px;
+    }
+
+
+    .main-menu .nav-link.active::after {
+        display: none;
+    }
+
+
+    .navbar-right {
+        margin-top: 15px;
+
+        padding-top: 15px;
+
+        border-top: 1px solid var(--nav-border);
+
+        flex-wrap: wrap;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .custom-navbar .container-fluid {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+
+    .custom-navbar .logo {
+        font-size: 20px;
+    }
+
+
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+
+        font-size: 17px;
+    }
+
+
+    .navbar-right {
+        gap: 7px;
+    }
+
+
+    .icon-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+
+    .login-btn,
+    .register-btn {
+        padding: 0 13px;
+    }
+
+}

@@ -1,0 +1,255 @@
+/* =========================================
+   ACTION BAR
+========================================= */
+
+.invoice-action-bar{
+    background:#f8f9fa;
+    padding:18px 0;
+    border-bottom:1px solid #e9ecef;
+    margin-bottom:40px;
+}
+
+.invoice-action-bar .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.back-link{
+    color:#555555;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+}
+
+.back-link:hover{
+    color:#0d6efd;
+}
+
+.download-invoice-btn{
+    background:#0d6efd;
+    color:#ffffff;
+    padding:10px 22px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    transition:0.3s ease;
+}
+
+.download-invoice-btn:hover{
+    background:#084298;
+    color:#ffffff;
+}
+
+
+/* =========================================
+   INVOICE BOX
+========================================= */
+
+.invoice-box{
+    max-width:800px;
+    margin:0 auto 60px;
+    background:#ffffff;
+    border:1px solid #e9ecef;
+    border-radius:16px;
+    padding:45px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.05);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.invoice-header{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.invoice-header h2{
+    font-size:26px;
+    font-weight:800;
+    color:#111111;
+    margin-bottom:8px;
+}
+
+.invoice-header h2 span{
+    color:#0d6efd;
+}
+
+.invoice-header p{
+    color:#6c757d;
+    font-size:13px;
+    line-height:1.6;
+    margin:0;
+}
+
+.invoice-title-box{
+    text-align:right;
+}
+
+.invoice-title-box h3{
+    font-size:24px;
+    font-weight:800;
+    color:#0d6efd;
+    margin-bottom:8px;
+}
+
+.invoice-title-box p{
+    color:#6c757d;
+    font-size:13px;
+    margin:0;
+}
+
+
+/* =========================================
+   BILLING
+========================================= */
+
+.invoice-billing{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    margin:25px 0;
+    flex-wrap:wrap;
+}
+
+.invoice-billing h5{
+    font-size:14px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+.invoice-billing p{
+    font-size:13.5px;
+    color:#555555;
+    line-height:1.7;
+    margin:0;
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.invoice-table{
+    width:100%;
+    border-collapse:collapse;
+    margin:25px 0;
+}
+
+.invoice-table thead{
+    background:#f8f9fa;
+}
+
+.invoice-table th{
+    padding:12px;
+    font-size:13px;
+    font-weight:700;
+    text-align:left;
+    border-bottom:2px solid #e9ecef;
+}
+
+.invoice-table td{
+    padding:12px;
+    font-size:13.5px;
+    color:#555555;
+    border-bottom:1px solid #f1f3f5;
+}
+
+.text-end{
+    text-align:right;
+}
+
+
+/* =========================================
+   TOTAL
+========================================= */
+
+.invoice-total{
+    max-width:300px;
+    margin-left:auto;
+}
+
+.invoice-total-row{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 0;
+    font-size:14px;
+    color:#555555;
+}
+
+.grand-total{
+    font-size:18px;
+    font-weight:700;
+    color:#111111;
+}
+
+.grand-total strong{
+    color:#0d6efd;
+}
+
+
+/* =========================================
+   FOOTER NOTE
+========================================= */
+
+.invoice-footer-note{
+    text-align:center;
+    margin-top:35px;
+    padding-top:20px;
+    border-top:1px dashed #e9ecef;
+    color:#6c757d;
+    font-size:14px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:767px){
+
+    .invoice-box{
+        padding:25px;
+    }
+
+    .invoice-header{
+        flex-direction:column;
+    }
+
+    .invoice-title-box{
+        text-align:left;
+    }
+
+    .invoice-billing{
+        flex-direction:column;
+    }
+
+}
+
+
+/* =========================================
+   PRINT STYLE (jab print/save as PDF karo)
+========================================= */
+
+@media print{
+
+    .invoice-action-bar{
+        display:none;
+    }
+
+    body{
+        background:#ffffff;
+    }
+
+}

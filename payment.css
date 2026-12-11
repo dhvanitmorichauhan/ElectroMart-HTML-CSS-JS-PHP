@@ -1,0 +1,932 @@
+/* =====================================================
+   ELECTROMART PAYMENT PAGE
+   MODERN PAYMENT CENTER DESIGN
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f5f7fb;
+    color: #111827;
+}
+
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.payment-page {
+    min-height: 100vh;
+    padding: 45px 0 70px;
+}
+
+
+/* =====================================================
+   TOP AREA
+===================================================== */
+
+.payment-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+
+.payment-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 14px;
+    color: #8a93a3;
+}
+
+
+.payment-breadcrumb a {
+    color: #1769e0;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+.payment-breadcrumb i {
+    font-size: 11px;
+    color: #a5adba;
+}
+
+
+.payment-top h1 {
+    margin: 0;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+
+.payment-top p {
+    margin: 8px 0 0;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   SECURE CHECKOUT
+===================================================== */
+
+.secure-payment {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(25, 50, 90, 0.05);
+}
+
+
+.secure-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf8f0;
+    color: #16a05d;
+    font-size: 21px;
+}
+
+
+.secure-payment strong {
+    display: block;
+    font-size: 13px;
+}
+
+
+.secure-payment span {
+    display: block;
+    margin-top: 2px;
+    color: #8a93a3;
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   PAYMENT STEPS
+===================================================== */
+
+.payment-steps {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 35px;
+    max-width: 750px;
+}
+
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 75px;
+    gap: 7px;
+}
+
+
+.step-number {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e7ebf2;
+    color: #8992a2;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+.step span {
+    font-size: 11px;
+    color: #8992a2;
+    font-weight: 600;
+}
+
+
+.step.completed .step-number {
+    background: #1769e0;
+    color: white;
+}
+
+
+.step.completed span {
+    color: #1769e0;
+}
+
+
+.step.current .step-number {
+    background: #111827;
+    color: white;
+    box-shadow: 0 0 0 6px rgba(23, 105, 224, 0.12);
+}
+
+
+.step.current span {
+    color: #111827;
+}
+
+
+.step-line {
+    flex: 1;
+    height: 2px;
+    background: #e0e5ed;
+    margin: 0 8px 21px;
+}
+
+
+.step-line.active {
+    background: #1769e0;
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.payment-error {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 17px;
+    margin-bottom: 25px;
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
+    color: #be123c;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   MAIN PAYMENT CARD
+===================================================== */
+
+.payment-main-card {
+    background: white;
+    border: 1px solid #e7ebf1;
+    border-radius: 22px;
+    padding: 30px;
+    box-shadow: 0 15px 45px rgba(31, 50, 80, 0.07);
+}
+
+
+/* =====================================================
+   CARD TITLE
+===================================================== */
+
+.payment-card-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #edf0f4;
+    margin-bottom: 22px;
+}
+
+
+.title-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 22px;
+    background: linear-gradient(
+        135deg,
+        #1769e0,
+        #6d4aff
+    );
+    box-shadow: 0 8px 20px rgba(23, 105, 224, 0.25);
+}
+
+
+.payment-card-title h2 {
+    font-size: 21px;
+    margin: 0;
+    font-weight: 750;
+}
+
+
+.payment-card-title p {
+    margin: 4px 0 0;
+    color: #8b94a5;
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   PAYMENT METHOD
+===================================================== */
+
+.payment-method {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 19px;
+    margin-bottom: 13px;
+    border: 1.5px solid #e6eaf0;
+    border-radius: 17px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    background: #fff;
+}
+
+
+.payment-method:hover {
+    border-color: #9ebff3;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(30, 80, 150, 0.07);
+}
+
+
+.payment-method.selected {
+    border-color: #1769e0;
+    background: #f5f9ff;
+    box-shadow: 0 0 0 3px rgba(23, 105, 224, 0.08);
+}
+
+
+.payment-method input {
+    display: none;
+}
+
+
+/* =====================================================
+   METHOD ICON
+===================================================== */
+
+.method-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+
+.upi-icon {
+    background: #edf8ff;
+    color: #1769e0;
+}
+
+
+.card-icon {
+    background: #f1efff;
+    color: #6546e8;
+}
+
+
+.cod-icon {
+    background: #edfaf3;
+    color: #159957;
+}
+
+
+/* =====================================================
+   METHOD CONTENT
+===================================================== */
+
+.method-content {
+    flex: 1;
+}
+
+
+.method-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+
+.method-title strong {
+    font-size: 15px;
+}
+
+
+.method-content p {
+    margin: 5px 0 8px;
+    color: #7b8494;
+    font-size: 12px;
+}
+
+
+.recommended {
+    padding: 3px 8px;
+    border-radius: 20px;
+    background: #e8f7ee;
+    color: #159957;
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+
+/* =====================================================
+   PAYMENT APPS
+===================================================== */
+
+.method-apps {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+
+.method-apps span {
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: #f1f3f6;
+    color: #6d7481;
+    font-size: 9px;
+    font-weight: 500;
+}
+
+
+/* =====================================================
+   CUSTOM RADIO
+===================================================== */
+
+.method-radio {
+    width: 22px;
+    height: 22px;
+    border: 2px solid #cbd2dc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.method-radio span {
+    width: 10px;
+    height: 10px;
+    background: transparent;
+    border-radius: 50%;
+}
+
+
+.payment-method.selected .method-radio {
+    border-color: #1769e0;
+}
+
+
+.payment-method.selected .method-radio span {
+    background: #1769e0;
+}
+
+
+/* =====================================================
+   SECURITY BOX
+===================================================== */
+
+.payment-security-box {
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+    margin-top: 22px;
+    padding: 15px;
+    background: #f8fafc;
+    border: 1px dashed #d8dee8;
+    border-radius: 13px;
+}
+
+
+.security-small-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8f7ee;
+    color: #159957;
+}
+
+
+.payment-security-box strong {
+    display: block;
+    font-size: 12px;
+}
+
+
+.payment-security-box p {
+    margin: 3px 0 0;
+    color: #8992a0;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   PLACE ORDER
+===================================================== */
+
+.place-order-btn {
+    width: 100%;
+    border: none;
+    margin-top: 20px;
+    padding: 16px 20px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    color: white;
+    background: linear-gradient(
+        135deg,
+        #1769e0,
+        #315ce8
+    );
+    box-shadow: 0 10px 25px rgba(23, 105, 224, 0.25);
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+
+.place-order-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(23, 105, 224, 0.32);
+}
+
+
+.place-order-btn span {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.place-order-btn strong {
+    font-size: 15px;
+}
+
+
+.place-order-btn i {
+    margin-left: 5px;
+}
+
+
+/* =====================================================
+   ORDER SUMMARY
+===================================================== */
+
+.payment-summary-card {
+    background: #111827;
+    color: white;
+    border-radius: 22px;
+    padding: 25px;
+    position: sticky;
+    top: 25px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
+}
+
+
+/* =====================================================
+   SUMMARY HEADER
+===================================================== */
+
+.summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+
+.summary-header span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #7faeff;
+    font-weight: 700;
+}
+
+
+.summary-header h3 {
+    margin: 4px 0 0;
+    font-size: 21px;
+}
+
+
+.summary-count {
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.08);
+    color: #d6deeb;
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   SUMMARY PRODUCTS
+===================================================== */
+
+.summary-products {
+    padding: 18px 0;
+}
+
+
+.summary-product {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+
+.summary-product:last-child {
+    border-bottom: none;
+}
+
+
+.summary-product-image {
+    position: relative;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: white;
+    padding: 4px;
+}
+
+
+.summary-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.summary-product-image span {
+    position: absolute;
+    right: -5px;
+    top: -6px;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    border-radius: 20px;
+    background: #1769e0;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8px;
+    font-weight: 700;
+}
+
+
+.summary-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+
+.summary-product-info strong {
+    display: block;
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+.summary-product-info span {
+    display: block;
+    margin-top: 3px;
+    color: #8d99aa;
+    font-size: 9px;
+}
+
+
+.summary-product-total {
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   CUSTOMER MINI CARD
+===================================================== */
+
+.customer-mini-card {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 13px;
+    margin: 5px 0 20px;
+    border-radius: 13px;
+    background: rgba(255,255,255,0.06);
+}
+
+
+.customer-mini-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(61, 130, 255, 0.18);
+    color: #78aaff;
+}
+
+
+.customer-mini-card span,
+.customer-mini-card strong,
+.customer-mini-card small {
+    display: block;
+}
+
+
+.customer-mini-card span {
+    font-size: 8px;
+    color: #7e8a9c;
+    text-transform: uppercase;
+}
+
+
+.customer-mini-card strong {
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+
+.customer-mini-card small {
+    color: #8c98a8;
+    font-size: 9px;
+    margin-top: 2px;
+}
+
+
+/* =====================================================
+   PRICE
+===================================================== */
+
+.summary-prices {
+    padding: 15px 0;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+
+.summary-prices div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+}
+
+
+.summary-prices span {
+    color: #a3adbd;
+    font-size: 11px;
+}
+
+
+.summary-prices strong {
+    font-size: 11px;
+}
+
+
+.summary-prices .free {
+    color: #48d597;
+}
+
+
+/* =====================================================
+   GRAND TOTAL
+===================================================== */
+
+.grand-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0 17px;
+}
+
+
+.grand-total span {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.grand-total small {
+    display: block;
+    margin-top: 3px;
+    color: #7d899b;
+    font-size: 8px;
+}
+
+
+.grand-total > strong {
+    color: #62a2ff;
+    font-size: 22px;
+}
+
+
+/* =====================================================
+   BACK BUTTON
+===================================================== */
+
+.back-checkout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    width: 100%;
+    padding: 11px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+    color: #aeb8c8;
+    text-decoration: none;
+    font-size: 10px;
+    transition: 0.2s ease;
+}
+
+
+.back-checkout:hover {
+    color: white;
+    background: rgba(255,255,255,0.05);
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 991px) {
+
+    .payment-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .secure-payment {
+        width: 100%;
+    }
+
+    .payment-summary-card {
+        position: static;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .payment-page {
+        padding: 25px 0 50px;
+    }
+
+    .payment-top h1 {
+        font-size: 29px;
+    }
+
+    .payment-steps {
+        margin-bottom: 25px;
+    }
+
+    .step-line {
+        margin-left: 2px;
+        margin-right: 2px;
+    }
+
+    .step {
+        min-width: 55px;
+    }
+
+    .step span {
+        font-size: 9px;
+    }
+
+    .step-number {
+        width: 32px;
+        height: 32px;
+    }
+
+    .payment-main-card {
+        padding: 18px;
+        border-radius: 17px;
+    }
+
+    .payment-method {
+        padding: 14px;
+        gap: 11px;
+    }
+
+    .method-icon {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        font-size: 19px;
+    }
+
+    .method-content p {
+        font-size: 10px;
+    }
+
+    .method-apps span {
+        font-size: 8px;
+    }
+
+    .payment-summary-card {
+        padding: 20px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .payment-top h1 {
+        font-size: 25px;
+    }
+
+    .secure-payment {
+        padding: 11px;
+    }
+
+    .payment-card-title h2 {
+        font-size: 18px;
+    }
+
+    .method-title strong {
+        font-size: 13px;
+    }
+
+    .recommended {
+        display: none;
+    }
+
+    .place-order-btn {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+}
